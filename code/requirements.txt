@@ -1,0 +1,15 @@
+# Core Libraries
+numpy==1.26.4
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+transformers==4.41.2
+accelerate==0.30.1
+bitsandbytes==0.43.0
+safetensors==0.5.3
+
+# Data Handling & Utils
+pandas==2.3.1
+pillow==11.3.0
+tqdm==4.67.1
+scikit-learn==1.7.1
